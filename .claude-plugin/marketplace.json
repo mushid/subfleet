@@ -1,0 +1,13 @@
+{
+  "name": "subfleet",
+  "owner": {
+    "name": "subfleet authors"
+  },
+  "plugins": [
+    {
+      "name": "subfleet",
+      "source": "./",
+      "description": "Submodule-federation ops + anchored knowledge base: subfleet-ops / kb-bootstrap / kb-audit skills, kb-surveyor agent"
+    }
+  ]
+}
